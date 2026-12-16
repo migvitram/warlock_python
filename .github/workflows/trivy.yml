@@ -16,7 +16,7 @@ jobs:
 
       - name: Build Local Docker Image
         run: |
-          docker build -t warlock_python-python:latest ./docker
+          docker build --pull --no-cache -t warlock_python-python:latest ./docker
 
       - name: Run Trivy vulnerability scanner
         uses: aquasecurity/trivy-action@master
