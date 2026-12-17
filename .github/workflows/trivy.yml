@@ -23,7 +23,7 @@ jobs:
         with:
           scan-type: 'image'
           image-ref: 'warlock_python-python:latest'
-          trivyignores: .trivyignore.yml
+          trivyignores: .github/workflows/.trivyignore.yml
           scanners: vuln
           ignore-unfixed: true
           format: 'table'
